@@ -4,20 +4,20 @@ Campus Paulo Freire,Manutenção Preventiva,1605,666095.22
 Campus Jorge Amado,Manutenção Preventiva,967,1056614.91
 Campus Jorge Amado,Estrutura Predial,851,490528.85
 Campus Sosígenes Costa,Estrutura Predial,812,852019.08
-Campus Paulo Freire,Estrutura Predial,780,345903.31
+Campus Paulo Freire,Estrutura Predial,781,345903.31
 Campus Jorge Amado,Elétrica,651,687855.79
 Reitoria,Estrutura Predial,542,249714.46
 Campus Jorge Amado,Climatização,515,152917.93
 Reitoria,Manutenção Preventiva,513,394003.53
 Campus Jorge Amado,Hidrossanitária,477,119215.9
-Reitoria,Climatização,469,58911.53
-Campus Sosígenes Costa,Elétrica,468,660169.07
+Reitoria,Climatização,470,58911.53
+Campus Sosígenes Costa,Elétrica,468,637096.07
 Campus Paulo Freire,Elétrica,462,154566.53
 Campus Sosígenes Costa,Climatização,394,274601.66
 Campus Paulo Freire,Hidrossanitária,385,35835.84
 Reitoria,Elétrica,374,20122.28
-Campus Sosígenes Costa,Hidrossanitária,322,292293.67
-Campus Paulo Freire,Climatização,312,181153.52
+Campus Sosígenes Costa,Hidrossanitária,323,292293.67
+Campus Paulo Freire,Climatização,314,181153.52
 Reitoria,Hidrossanitária,223,14649.43
 Campus Jorge Amado,Instalação de Acessórios e Mobiliário,151,6844.54
 Campus Paulo Freire,Instalação de Acessórios e Mobiliário,149,7362.17
@@ -64,6 +64,7 @@ Campus Paulo Freire,Orçamento,2,0.0
 Campus Paulo Freire,Revisão,2,0.0
 Campus Maria Felipa - Jequié,Climatização,1,0.0
 Campus Maria Felipa - Jequié,Instalação de Acessórios e Mobiliário,1,0.0
+Campus Maria Felipa - Jequié,Área Externa e Ambiental,1,0.0
 Campus Paulo Freire,Equipamentos de Transporte,1,0.0
 Campus Sosígenes Costa,Memorial,1,0.0
 Campus Sosígenes Costa,Orçamento,1,0.0
