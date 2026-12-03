@@ -1,26 +1,26 @@
 ﻿Campus,Categoria_raiz,N_chamados,Valor_total_R$
-Campus Sosígenes Costa,Manutenção Preventiva,1899,1919292.93
+Campus Sosígenes Costa,Manutenção Preventiva,1901,1919292.93
 Campus Paulo Freire,Manutenção Preventiva,1605,666095.22
 Campus Jorge Amado,Manutenção Preventiva,967,1056614.91
-Campus Jorge Amado,Estrutura Predial,851,490528.85
-Campus Sosígenes Costa,Estrutura Predial,812,852019.08
-Campus Paulo Freire,Estrutura Predial,781,345903.31
-Campus Jorge Amado,Elétrica,651,687855.79
+Campus Jorge Amado,Estrutura Predial,852,490528.85
+Campus Sosígenes Costa,Estrutura Predial,813,852019.08
+Campus Paulo Freire,Estrutura Predial,782,345951.54
+Campus Jorge Amado,Elétrica,652,687855.79
 Reitoria,Estrutura Predial,542,249714.46
-Campus Jorge Amado,Climatização,515,152917.93
-Reitoria,Manutenção Preventiva,513,394003.53
-Campus Jorge Amado,Hidrossanitária,477,119215.9
-Reitoria,Climatização,470,58911.53
-Campus Sosígenes Costa,Elétrica,468,637096.07
-Campus Paulo Freire,Elétrica,462,154566.53
+Campus Jorge Amado,Climatização,516,152917.93
+Reitoria,Manutenção Preventiva,515,394003.53
+Campus Jorge Amado,Hidrossanitária,478,119215.9
+Reitoria,Climatização,471,58911.53
+Campus Sosígenes Costa,Elétrica,469,637096.07
+Campus Paulo Freire,Elétrica,466,154566.53
 Campus Sosígenes Costa,Climatização,394,274601.66
 Campus Paulo Freire,Hidrossanitária,385,35835.84
 Reitoria,Elétrica,374,20122.28
 Campus Sosígenes Costa,Hidrossanitária,323,292293.67
-Campus Paulo Freire,Climatização,314,181153.52
+Campus Paulo Freire,Climatização,315,183094.27
 Reitoria,Hidrossanitária,223,14649.43
 Campus Jorge Amado,Instalação de Acessórios e Mobiliário,151,6844.54
-Campus Paulo Freire,Instalação de Acessórios e Mobiliário,149,7362.17
+Campus Paulo Freire,Instalação de Acessórios e Mobiliário,151,7362.17
 Reitoria,TI / Dados / Rede,139,9738.18
 Campus Sosígenes Costa,TI / Dados / Rede,132,14455.92
 Campus Jorge Amado,TI / Dados / Rede,126,41324.47
@@ -30,8 +30,8 @@ Campus Paulo Freire,Outros,82,13168.2
 Campus Sosígenes Costa,Outros,71,1449.05
 Campus Jorge Amado,Área Externa e Ambiental,69,104614.13
 Reitoria,Instalação de Acessórios e Mobiliário,68,6618.84
-Reitoria,Outros,59,394.05
-Campus Sosígenes Costa,Instalação de Acessórios e Mobiliário,53,15669.28
+Reitoria,Outros,60,394.05
+Campus Sosígenes Costa,Instalação de Acessórios e Mobiliário,54,15669.28
 Campus Sosígenes Costa,Projetos e Reformas,45,158837.14
 Campus Jorge Amado,Posto de trabalho,32,3312419.33
 Campus Paulo Freire,Projeto,31,0.0
@@ -39,13 +39,13 @@ Campus Paulo Freire,Área Externa e Ambiental,31,63607.19
 Campus Sosígenes Costa,Posto de trabalho,31,4320078.46
 Campus Jorge Amado,Suprimentos / Apoio Técnico,30,38233.48
 Campus Paulo Freire,Suprimentos / Apoio Técnico,27,45848.14
-Campus Sosígenes Costa,Área Externa e Ambiental,26,65741.75
+Campus Sosígenes Costa,Área Externa e Ambiental,27,65741.75
 Reitoria,Projetos e Reformas,26,20460.06
 Campus Sosígenes Costa,Suprimentos / Apoio Técnico,25,102489.21
 Campus Jorge Amado,Projetos e Reformas,21,162097.27
 Campus Paulo Freire,Posto de trabalho,21,1638178.92
 Reitoria,Suprimentos / Apoio Técnico,21,81876.76
-Reitoria,Posto de trabalho,18,1366413.33
+Reitoria,Posto de trabalho,18,1346922.81
 Campus Jorge Amado,Equipamentos de Transporte,14,20287.49
 Campus Paulo Freire,Projetos e Reformas,14,22620.47
 Campus Sosígenes Costa,Segurança contra Incêndio,10,8371.46
