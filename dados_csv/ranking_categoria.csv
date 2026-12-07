@@ -1,13 +1,13 @@
 ﻿Dimensao,N_chamados,Valor_total_R$,Valor_medio_R$,Confianca_media
-Manutenção Preventiva > Ar condicionado split,1956,1284544.37,656.72,0.7629
-Climatização > Ar condicionado split,1654,547816.43,331.21,0.79
-Hidrossanitária > Hidráulica,1352,208244.63,154.03,0.8085
+Manutenção Preventiva > Ar condicionado split,1976,1284544.37,650.07,0.7637
+Climatização > Ar condicionado split,1656,547816.43,330.81,0.79
+Hidrossanitária > Hidráulica,1353,208244.63,153.91,0.8085
 Estrutura Predial > Alvenaria / Pisos / Estrutura,1312,1111219.68,846.97,0.7914
 Manutenção Preventiva > Gerador,1217,128763.37,105.8,0.8967
 "Estrutura Predial > Esquadrias, porta, portão e janelas",1017,195937.64,192.66,0.79
 Elétrica > Instalações elétricas,979,344476.63,351.87,0.8322
-Elétrica > Iluminação,784,740128.16,944.04,0.8314
-Manutenção Preventiva > Quadros Elétricos,581,4766.27,8.2,0.873
+Elétrica > Iluminação,786,740128.16,941.64,0.8308
+Manutenção Preventiva > Quadros Elétricos,582,4766.27,8.19,0.8719
 TI / Dados / Rede > Ponto de rede / fibra ótica / Wi-fi,448,71111.46,158.73,0.7411
 "Instalação de Acessórios e Mobiliário > Instalação/reparo de equipamentos (Suportes de TV, acessórios de banheiro e quadro branco)",366,14226.15,38.87,0.7339
 Manutenção Preventiva > Reservatório,305,3850.46,12.62,0.6853
@@ -21,7 +21,7 @@ Estrutura Predial > Forro,155,228232.37,1472.47,0.7594
 Elétrica > Nobreak,132,3067.46,23.24,0.8294
 Área Externa e Ambiental > Manutenção área externa / meio ambiente / Poda de árvore / Roçagem,129,227924.26,1766.85,0.7388
 Posto de trabalho > Contratação de Posto de trabalho,102,10617599.52,104094.11,0.7757
-Manutenção Preventiva > Elevador,98,273621.38,2792.05,0.682
+Manutenção Preventiva > Elevador,101,273621.38,2709.12,0.6689
 Suprimentos / Apoio Técnico > Materiais,86,247169.72,2874.07,0.8237
 Projetos e Reformas > Reforma,81,345791.27,4269.03,0.9331
 "Manutenção Preventiva > Sistemas de combate a incêndio (extintores, hidrantes)",66,290978.39,4408.76,0.7976
@@ -34,7 +34,7 @@ Elétrica > Gerador,40,140606.55,3515.16,0.846
 TI / Dados / Rede > Coleta de dados,40,0.0,0.0,0.897
 Outros > Outros,36,15391.98,427.56,0.8072
 Manutenção Preventiva > Esgoto,34,56816.24,1671.07,0.9232
-Manutenção Preventiva > Hidráulica,34,4482.55,131.84,0.767
+Manutenção Preventiva > Hidráulica,34,4482.55,131.84,0.7612
 "Segurança contra Incêndio > Sistemas de combate a incêndio (extintores, hidrantes)",30,27076.0,902.53,0.769
 Projetos e Reformas > Projeto,25,18223.67,728.95,0.8972
 Equipamentos de Transporte > Elevador,24,26816.18,1117.34,0.7658
