@@ -1,10 +1,10 @@
 ﻿Dimensao,N_chamados,Valor_total_R$,Valor_medio_R$,Confianca_media
 Manutenção Preventiva > Ar condicionado split,1976,1284544.37,650.07,0.7637
-Climatização > Ar condicionado split,1661,549908.21,331.07,0.7899
-Hidrossanitária > Hidráulica,1356,209664.27,154.62,0.8082
+Climatização > Ar condicionado split,1665,549908.21,330.28,0.7891
+Hidrossanitária > Hidráulica,1357,209664.27,154.51,0.8081
 Estrutura Predial > Alvenaria / Pisos / Estrutura,1312,1111219.68,846.97,0.7914
 Manutenção Preventiva > Gerador,1217,128763.37,105.8,0.8967
-"Estrutura Predial > Esquadrias, porta, portão e janelas",1017,195937.64,192.66,0.79
+"Estrutura Predial > Esquadrias, porta, portão e janelas",1018,195937.64,192.47,0.79
 Elétrica > Instalações elétricas,979,344476.63,351.87,0.8322
 Elétrica > Iluminação,786,740128.16,941.64,0.8308
 Manutenção Preventiva > Quadros Elétricos,582,4766.27,8.19,0.8719
@@ -14,12 +14,12 @@ Manutenção Preventiva > Reservatório,305,3850.46,12.62,0.6853
 Manutenção Preventiva > Vistoria em Instalações,284,539290.75,1898.91,0.8856
 Outros > Erro de chamado,266,0.0,0.0,0.7461
 Estrutura Predial > Infiltração,231,29987.16,129.81,0.7422
-"Estrutura Predial > Telhados, calhas, rufos, etc.",214,280961.93,1312.91,0.8104
+"Estrutura Predial > Telhados, calhas, rufos, etc.",216,280961.93,1300.75,0.8085
 Manutenção Preventiva > Ar condicionado central,175,117999.54,674.28,0.7292
 Manutenção Preventiva > Iluminação,158,30963.3,195.97,0.7199
 Estrutura Predial > Forro,155,228232.37,1472.47,0.7594
 Elétrica > Nobreak,132,3067.46,23.24,0.8294
-Área Externa e Ambiental > Manutenção área externa / meio ambiente / Poda de árvore / Roçagem,129,231165.46,1791.98,0.7388
+Área Externa e Ambiental > Manutenção área externa / meio ambiente / Poda de árvore / Roçagem,130,231165.46,1778.2,0.7368
 Posto de trabalho > Contratação de Posto de trabalho,102,10617599.52,104094.11,0.7757
 Manutenção Preventiva > Elevador,101,273621.38,2709.12,0.6689
 Suprimentos / Apoio Técnico > Materiais,86,247719.23,2880.46,0.8237
