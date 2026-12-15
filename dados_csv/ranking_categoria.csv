@@ -1,11 +1,11 @@
 ﻿Dimensao,N_chamados,Valor_total_R$,Valor_medio_R$,Confianca_media
 Manutenção Preventiva > Ar condicionado split,1976,1284544.37,650.07,0.7637
-Climatização > Ar condicionado split,1665,549908.21,330.28,0.7891
-Hidrossanitária > Hidráulica,1357,209664.27,154.51,0.8081
+Climatização > Ar condicionado split,1667,550892.28,330.47,0.7892
+Hidrossanitária > Hidráulica,1358,209664.27,154.39,0.8081
 Estrutura Predial > Alvenaria / Pisos / Estrutura,1312,1111219.68,846.97,0.7914
 Manutenção Preventiva > Gerador,1217,128763.37,105.8,0.8967
 "Estrutura Predial > Esquadrias, porta, portão e janelas",1018,195937.64,192.47,0.79
-Elétrica > Instalações elétricas,979,344476.63,351.87,0.8322
+Elétrica > Instalações elétricas,982,344476.63,350.79,0.8321
 Elétrica > Iluminação,786,740128.16,941.64,0.8308
 Manutenção Preventiva > Quadros Elétricos,582,4766.27,8.19,0.8719
 TI / Dados / Rede > Ponto de rede / fibra ótica / Wi-fi,449,71111.46,158.38,0.7406
