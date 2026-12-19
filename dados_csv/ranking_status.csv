@@ -1,7 +1,7 @@
 ﻿Dimensao,N_chamados,Valor_total_R$,Valor_medio_R$,Confianca_media
-Fechado,13924,19529915.83,1402.61,0.81
-Solucionado,732,450148.21,614.96,0.6434
-Em atendimento (atribuído),215,164269.22,764.04,0.6585
+Fechado,13926,19529993.37,1402.41,0.81
+Solucionado,743,451027.35,607.04,0.6437
+Em atendimento (atribuído),217,167108.28,770.08,0.6639
 Pendente,13,129091.27,9930.1,0.6838
-Novo,11,0.0,0.0,0.69
+Novo,12,0.0,0.0,0.6625
 Em atendimento (planejado),9,8185.56,909.51,0.8589
