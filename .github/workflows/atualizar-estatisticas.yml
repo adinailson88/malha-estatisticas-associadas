@@ -26,6 +26,8 @@ jobs:
           python-version: '3.11'
 
       - name: Gerar estatisticas
+        env:
+          HUB_MALHA_IA_TOKEN: ${{ secrets.HUB_MALHA_IA_TOKEN }}
         run: python scripts/gerar_estatisticas_associadas.py
 
       - name: Gerar CSVs
